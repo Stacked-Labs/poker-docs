@@ -28,7 +28,7 @@ A few practical consequences:
 
 ## What the contract can and can't do
 
-The contract's logic is fixed at deployment. No party — including Stacked — can change a deployed table's rules.
+Stacked can update the contract code behind every table, and can pause normal withdrawals. It can't make the contract pay your stack to anyone but you, and it can't switch off the 24-hour emergency exit. [Code and contracts](#code-and-contracts) below explains why updates exist.
 
 **The contract can:**
 
