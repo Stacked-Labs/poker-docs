@@ -33,7 +33,7 @@ const jsonLd = {
     sameAs: [
       "https://x.com/stacked_poker",
       "https://discord.gg/xdaC5gRP4E",
-      "https://t.me/stackedpoker",
+      "https://t.me/+9eaacK1l_G1mMTdh",
       "https://github.com/Stacked-Labs",
     ],
   },
@@ -206,7 +206,7 @@ const config: Config = {
           position: "right",
         },
         {
-          href: "https://t.me/stackedpoker",
+          href: "https://t.me/+9eaacK1l_G1mMTdh",
           className: "navbar_logo navbar_telegram",
           position: "right",
         },
@@ -283,7 +283,7 @@ const config: Config = {
             },
             {
               label: "Telegram",
-              href: "https://t.me/stackedpoker",
+              href: "https://t.me/+9eaacK1l_G1mMTdh",
             },
             {
               label: "GitHub",
