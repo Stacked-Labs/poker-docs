@@ -64,8 +64,8 @@ Once you're signed in, click **Add funds** in the header. You can buy USDC with 
 
 ## Access
 
-**Is Stacked available in my country?**
-We're finalizing the geographic availability list. See [Where Stacked is available](/docs/reference/availability) for current status.
+**Is Stacked available in my region?**
+Stacked is not available in a few regions, and in some others only Free Play is open because real-money play is not offered there. See [Where Stacked is available](/docs/reference/availability) for both lists.
 
 **Tournaments?**
 Yes — Stacked runs buy-in tournaments alongside cash games, with prize pools settled on-chain. See [Tournaments](/docs/playing/tournaments).
