@@ -4,29 +4,53 @@ sidebar_position: 82
 
 # Where Stacked is available
 
-:::info
+This page lists the regions where Stacked Poker is not available, and the regions where only Free Play is open, so you know what you can play before you sit down.
 
-This page is being finalized. We're working through the geographic availability list with our legal team. Until that's locked, treat the information here as preliminary.
+## Regions where Stacked is not available
 
-:::
+Stacked is not available in these 4 regions. That covers all play, Free Play included.
 
-Stacked is designed to be permissionless — connect a wallet, sit at a table, play. That said, some jurisdictions block access to online poker platforms by law, and Stacked respects those restrictions.
+- Cuba
+- Iran
+- North Korea
+- Syria
 
-## Blocked regions
+## Regions where only Free Play is open
 
-_The specific list of blocked regions will appear here once finalized._
+Real-money play is not offered in these 7 regions. Free Play is open there.
 
-If access is restricted in your region, Stacked may block sign-in from your network connection. We won't take steps beyond that — no probabilistic geofencing.
+- Australia
+- France
+- Italy
+- Netherlands
+- Spain
+- United Kingdom
+- United States
 
-## Sanctioned jurisdictions
+For example, a player in Spain can play Free Play, but cannot buy in at a real-money table or event. A player in Cuba cannot play at all.
 
-Stacked does not operate in jurisdictions subject to comprehensive US, UK, or EU sanctions. _Specific list pending._
+These lists can change.
+
+## How we tell where you are
+
+We go by the region your connection appears to come from. Using a VPN or a similar tool to get around a restriction is against the [Terms](https://stackedpoker.io/terms).
+
+## Who can play for real money
+
+Real-money play is for adults. You must be 18 or older, or the age of majority where you live if that is higher. The app asks you to confirm this once, before your first real-money action.
+
+## If you already have money at a table
+
+If you already have money at a table, you can always leave the table and cash out. A region restriction never stops that.
+
+If hands stop settling for 24 hours, you can withdraw your own stack. See [the 24-hour exit](/docs/your-money/emergency-exit).
 
 ## Your local laws
 
-You're responsible for knowing whether real-money online poker is permitted where you are. Stacked does not provide legal advice and isn't a substitute for checking your local rules.
+You are responsible for knowing whether real-money online poker is allowed where you live. Stacked does not give legal advice.
 
 ## What's next
 
-- [How custody works →](/docs/your-money/custody) — how on-chain custody works.
-- [FAQ →](/docs/reference/faq) — common questions.
+- [Play responsibly](/docs/reference/play-responsibly): take a break from real-money play, and where to get help.
+- [Free Play vs real-money](/docs/playing/free-play-vs-real-money): how the two kinds of table differ.
+- [FAQ](/docs/reference/faq): common questions.

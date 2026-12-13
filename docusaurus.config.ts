@@ -268,6 +268,14 @@ const config: Config = {
               label: "FAQ",
               to: "/docs/reference/faq",
             },
+            {
+              label: "Play responsibly",
+              to: "/docs/reference/play-responsibly",
+            },
+            {
+              label: "Where Stacked is available",
+              to: "/docs/reference/availability",
+            },
           ],
         },
         {
