@@ -11,7 +11,7 @@ There are two simple ways to do it: buy USDC with a card inside Stacked Poker, o
 ## What you need
 
 - **USDC.** A digital dollar that holds a stable value.
-- **On Base.** Base is the network Stacked runs on, an Ethereum-based network with very low fees. USDC on other networks (Ethereum mainnet, Polygon and others) won't work for real-money tables until you move it onto Base.
+- **On Base.** Base is the network Stacked runs on, an Ethereum-based network with very low fees. USDC on other networks (Ethereum, Arbitrum, Optimism, Polygon, BNB Chain) won't work for real-money tables until it is on Base. Stacked Poker can move it for you: see [Add funds from another network](/docs/getting-started/add-funds-from-another-network).
 
 ## Buy with a card
 
@@ -41,7 +41,7 @@ Coinbase supports sending USDC on Base directly, with no bridge needed. Many oth
 
 ## Already hold crypto somewhere else?
 
-- **USDC on Ethereum mainnet.** Use the [official Base bridge](https://bridge.base.org/) to move it to Base.
+- **USDC on Ethereum, Arbitrum, Optimism, Polygon or BNB Chain.** Add it from inside Stacked Poker: see [Add funds from another network](/docs/getting-started/add-funds-from-another-network).
 - **Other tokens.** If you hold other tokens on Base, swap them into USDC on any Base-compatible exchange app (Uniswap, Aerodrome and others).
 
 Once USDC shows up in your wallet balance on Base, you're ready to sit down.
