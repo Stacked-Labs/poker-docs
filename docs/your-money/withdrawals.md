@@ -25,6 +25,17 @@ If you signed in with your own wallet, you pay the small network fee (gas) on th
 
 Your wallet balance is money away from any table. Cash out also sends it to an exchange or a wallet you choose. Check the destination before you confirm: a cash out can't be reversed.
 
+Cash outs start at 1 USDC.
+
+## Cash out to another network
+
+Your exchange or wallet may expect USDC on Ethereum, Arbitrum, Optimism, Polygon or BNB Chain rather than on Base. Pick that network on the Cash out page, paste the address, and the page shows **Fee**, **You get** and the time before you confirm. For an exchange, choose the same network there when you copy its address, so the two match.
+
+- **The fee.** It pays for converting your USDC to the network you pick. On Base, there is no such fee. If the fee is more than a tenth of the cash out, the page says so.
+- **Minimums.** To another network, the smallest cash out is 5 USDC, or 20 USDC to Ethereum.
+- **Check the address.** A cash out can't be reversed, and an address on the wrong network can mean lost money. Paste it from the exchange or wallet instead of typing it.
+- **You can close the page.** A cash out to another network keeps going, and **Recent** shows when it lands.
+
 ## Other ways your stack comes back
 
 The same step applies any time a contract is holding your money for you:
@@ -44,5 +55,6 @@ Your table stack is whatever was last settled onchain, and that updates at the e
 ## What's next
 
 - [Buying in →](/docs/your-money/deposits): moving money from your wallet balance to a table.
+- [Add funds from another network →](/docs/getting-started/add-funds-from-another-network): bringing USDC in from Ethereum, Arbitrum and others.
 - [How custody works →](/docs/your-money/custody): what the contract holds and how.
 - [The 24-hour exit →](/docs/your-money/emergency-exit): the safety net if hands stop settling.
